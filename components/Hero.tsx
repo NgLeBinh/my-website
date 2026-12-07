@@ -17,10 +17,16 @@ export default function Hero() {
           <p className="hero-pretitle">A PERSONAL TOUR EXPERIENCE</p>
 
           <h1 className="hero-title">
-            A DAY
+            a day
             <br />
-            <span>WITH B.</span>
+            <span>with b.</span>
           </h1>
+
+          <h2 className="hero-title hero-title-alt">
+  a day
+  <br />
+  <span>with b.</span>
+</h2>
 
           <p className="hero-description">
             {hero.description}

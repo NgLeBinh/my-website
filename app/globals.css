@@ -1,5 +1,27 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Cyberpop";
+  src: url("/fonts/Cyberjimmy-gwA5.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Honeycomb";
+  src: url("/fonts/EusociaSolid-9qe7.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pixel";
+  src: url("/fonts/PixelQuest-3lnq3.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --ice: #eaf3fa;
   --silver: #c7d1dc;
@@ -146,14 +168,29 @@ a {
   letter-spacing: 4px;
 }
 
-.hero-title {
-  margin: 20px 0;
-  font-size: clamp(75px, 12vw, 160px);
-  line-height: 0.78;
-  letter-spacing: -0.1em;
+
+.hero-title,
+.hero-title-alt {
+  grid-area: 1 / 1;
+  margin: 0;
+  font-size: clamp(100px, 24vw, 240px);
+  line-height: 0.7;
+  letter-spacing: 0.1em;
   font-weight: 950;
 }
 
+.hero-title {
+  font-family: "Honeycomb", sans-serif;
+  -webkit-text-stroke: 3px #000;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title-alt {
+  font-family: "Pixel", sans-serif;
+  position: relative;
+  z-index: 1;
+}
 .hero-title span {
   background: linear-gradient(
     110deg,
