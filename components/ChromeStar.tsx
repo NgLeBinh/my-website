@@ -12,28 +12,27 @@ function StarModel() {
 
   useFrame((_, delta) => {
     if (starRef.current) {
-      starRef.current.rotation.y += delta * 0.7;
-      starRef.current.rotation.x += delta * 0.2;
+      starRef.current.rotation.y += delta * 0.8;
     }
   });
 
   return (
     <group ref={starRef}>
-      <primitive object={scene} scale={1.5} />
+      <primitive object={scene} scale={1.3} />
     </group>
   );
 }
 
 export default function ChromeStar() {
   return (
-    <div style={{ width: "100%", height: "300px" }}>
+    <div style={{ width: "1000%", height: "4000px" }}>
       <Canvas
-        camera={{ position: [0, 0, 5], fov: 40 }}
+        camera={{ position: [0, 0, 5], fov: 30 }}
         gl={{ alpha: true, antialias: true }}
       >
         <Suspense fallback={null}>
           <Environment preset="studio" />
-          <ambientLight intensity={0.5} />
+          <ambientLight intensity={20} />
           <StarModel />
         </Suspense>
       </Canvas>

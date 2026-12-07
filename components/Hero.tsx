@@ -32,23 +32,23 @@ export default function Hero() {
         </div>
 
         <div className="hero-art">
-        <img
-        src={hero.image}
-        alt="Discover Osaka with B"
-        className="hero-image"
-    />
+  <img
+    src={hero.image}
+    alt="Discover Osaka with B"
+    className="hero-image"
+  />
 
-        <div className="hero-star">
-        <ChromeStar />
-        </div>
+  <div className="hero-star">
+    <ChromeStar />
+  </div>
 
-          <div className="hero-image-label">
-            <span>35°00' N</span>
-            <span>NAKAZAKICHO, OSAKA</span>
-          </div>
+  <div className="hero-image-label">
+    <span>35°00' N</span>
+    <span>NAKAZAKICHO, OSAKA</span>
+  </div>
 
-          <div className="hero-sticker">B★</div>
-        </div>
+  <div className="hero-sticker">B★</div>
+</div>
       </div>
 
       <div className="hero-bottom">
